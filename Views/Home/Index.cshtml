@@ -1,0 +1,137 @@
+@{
+    ViewData["Title"] = "Bienvenida";
+}
+
+<div class="container">
+
+    <div class="row align-items-center g-4 mb-5">
+        <div class="col-lg-7">
+            <p class="text-uppercase text-secondary small mb-2">Laboratorio 01</p>
+            <h1 class="display-4 fw-bold mb-3">Bienvenido</h1>
+            <p class="lead text-secondary mb-4">Mi primera aplicación construida con ASP.NET Core MVC, Razor y Bootstrap.</p>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-sm-4">
+                            <p class="text-secondary small mb-1">Nombre</p>
+                            <p class="fw-semibold mb-3">Milton Josue Ramírez Góngora</p>
+                        </div>
+                        <div class="col-sm-4">
+                            <p class="text-secondary small mb-1">Carrera</p>
+                            <p class="fw-semibold mb-3">Ingeniería en Desarrollo de Software</p>
+                        </div>
+                        <div class="col-sm-4">
+                            <p class="text-secondary small mb-1">Asignatura</p>
+                            <p class="fw-semibold mb-3">Desarrollo Multiplataforma de Aplicaciones Web</p>
+                        </div>
+                    </div>
+                    <hr class="my-2" />
+                    <p class="text-secondary small mb-0">Fecha y hora del servidor: <span class="fw-semibold text-body">@DateTime.Now</span></p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-5 text-center">
+            <img src="~/images/tecnologia.png" alt="Red de nodos tecnológica" class="img-fluid rounded shadow" width="480" />
+        </div>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-lg-8">
+            <h2 class="h3 fw-bold mb-3">Sobre mí</h2>
+            <p class="text-secondary">
+                Soy estudiante de cuarto año en la Universidad Católica de El Salvador, con base en Santa Ana.
+                Trabajo como desarrollador freelance en proyectos que van desde aplicaciones Android nativas
+                hasta APIs en Node.js y despliegues en servidores Linux. Me interesa construir software funcional
+                y de calidad de producción, no solo prototipos.
+            </p>
+            <a href="https://github.com/Milton84-toc" class="btn btn-primary mt-2" target="_blank" rel="noopener">Ver mi GitHub</a>
+        </div>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="h3 fw-bold mb-1">Mis proyectos personales</h2>
+            <p class="text-secondary mb-4">Proyectos reales en los que he trabajado durante este año.</p>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6 col-xl-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <div class="mb-2">
+                        <span class="badge text-bg-primary">Node.js</span>
+                        <span class="badge text-bg-secondary">SQLite</span>
+                    </div>
+                    <h3 class="h5 card-title">TradeFlow SV</h3>
+                    <p class="card-text text-secondary small flex-grow-1">Plataforma para exportadores salvadoreños que consulta datos de cumplimiento de la FDA mediante su API oficial.</p>
+                    <div>
+                        <p class="small text-secondary mb-1">Avance</p>
+                        <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="height: 6px;">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <div class="mb-2">
+                        <span class="badge text-bg-primary">C# / .NET 8</span>
+                        <span class="badge text-bg-secondary">SignalR</span>
+                    </div>
+                    <h3 class="h5 card-title">ilabor</h3>
+                    <p class="card-text text-secondary small flex-grow-1">Sistema de gestión para cifrado de CV con Clean Architecture: chats cifrados con llaves, cvs cifrados para que tu informacion nunca este expuesta</p>
+                    <div>
+                        <p class="small text-secondary mb-1">Avance</p>
+                        <div class="progress" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="height: 6px;">
+                            <div class="progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <div class="mb-2">
+                        <span class="badge text-bg-primary">Android / Java</span>
+                        <span class="badge text-bg-secondary">IA</span>
+                    </div>
+                    <h3 class="h5 card-title">DiabHelp</h3>
+                    <p class="card-text text-secondary small flex-grow-1">Aplicación Android nativa para el manejo de la diabetes, con análisis de alimentos por foto y soporte trilingüe.</p>
+                    <div>
+                        <p class="small text-secondary mb-1">Avance</p>
+                        <div class="progress" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="height: 6px;">
+                            <div class="progress-bar" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-xl-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <div class="mb-2">
+                        <span class="badge text-bg-primary">Flutter</span>
+                        <span class="badge text-bg-secondary">Node.js</span>
+                    </div>
+                    <h3 class="h5 card-title">Mandaditos</h3>
+                    <p class="card-text text-secondary small flex-grow-1">Súper app de entregas para El Salvador: comida, paquetes y encargos, con tres roles de usuario y mapas de OpenStreetMap.</p>
+                    <div>
+                        <p class="small text-secondary mb-1">Avance</p>
+                        <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="height: 6px;">
+                            <div class="progress-bar" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

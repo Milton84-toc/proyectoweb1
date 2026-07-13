@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "39rrTN3j+mV7hm5A9vZVS91HwT2AOhg2ChIM680mqHk=",
+  "Source": "BienvenidaMvc",
+  "BasePath": "_content/BienvenidaMvc",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BienvenidaMvc\\wwwroot",
+      "Source": "BienvenidaMvc",
+      "ContentRoot": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\",
+      "BasePath": "_content/BienvenidaMvc",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\css\\site.css",
+      "SourceId": "BienvenidaMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\",
+      "BasePath": "_content/BienvenidaMvc",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "qh7kgg15k7",
+      "Integrity": "Ev3GjaT99Z/a9ed/HjXo0K4lqrPD24QLLyCC6B8vIAk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\images\\tecnologia.png",
+      "SourceId": "BienvenidaMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\",
+      "BasePath": "_content/BienvenidaMvc",
+      "RelativePath": "images/tecnologia#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2w81iz4bay",
+      "Integrity": "QqHdJCXlieJ0rY961tZ4Op7LpNTeKpr2nIUoUH3zRxs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\tecnologia.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "179"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ev3GjaT99Z/a9ed/HjXo0K4lqrPD24QLLyCC6B8vIAk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Jul 2026 05:40:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ev3GjaT99Z/a9ed/HjXo0K4lqrPD24QLLyCC6B8vIAk="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.qh7kgg15k7.css",
+      "AssetFile": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "179"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ev3GjaT99Z/a9ed/HjXo0K4lqrPD24QLLyCC6B8vIAk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Jul 2026 05:40:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qh7kgg15k7"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ev3GjaT99Z/a9ed/HjXo0K4lqrPD24QLLyCC6B8vIAk="
+        }
+      ]
+    },
+    {
+      "Route": "images/tecnologia.2w81iz4bay.png",
+      "AssetFile": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\images\\tecnologia.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23104"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QqHdJCXlieJ0rY961tZ4Op7LpNTeKpr2nIUoUH3zRxs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Jul 2026 05:40:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2w81iz4bay"
+        },
+        {
+          "Name": "label",
+          "Value": "images/tecnologia.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QqHdJCXlieJ0rY961tZ4Op7LpNTeKpr2nIUoUH3zRxs="
+        }
+      ]
+    },
+    {
+      "Route": "images/tecnologia.png",
+      "AssetFile": "D:\\Proyecto1\\BienvenidaMvc\\wwwroot\\images\\tecnologia.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23104"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QqHdJCXlieJ0rY961tZ4Op7LpNTeKpr2nIUoUH3zRxs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Jul 2026 05:40:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QqHdJCXlieJ0rY961tZ4Op7LpNTeKpr2nIUoUH3zRxs="
+        }
+      ]
+    }
+  ]
+}

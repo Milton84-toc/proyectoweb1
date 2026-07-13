@@ -1,0 +1,16 @@
+body {
+  background-color: #0d0f14;
+}
+
+.card {
+  background-color: #14171f;
+}
+
+.navbar,
+footer {
+  border-color: #1f232e !important;
+}
+
+.progress {
+  background-color: #1f232e;
+}
